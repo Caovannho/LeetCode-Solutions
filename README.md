@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1741-find-total-time-spent-by-each-employee](https://github.com/Caovannho/LeetCode-Solutions/tree/master/1741-find-total-time-spent-by-each-employee) |
 | [1795-rearrange-products-table](https://github.com/Caovannho/LeetCode-Solutions/tree/master/1795-rearrange-products-table) |
 | [1890-the-latest-login-in-2020](https://github.com/Caovannho/LeetCode-Solutions/tree/master/1890-the-latest-login-in-2020) |
+| [3421-find-students-who-improved](https://github.com/Caovannho/LeetCode-Solutions/tree/master/3421-find-students-who-improved) |
 | [3436-find-valid-emails](https://github.com/Caovannho/LeetCode-Solutions/tree/master/3436-find-valid-emails) |
 | [3451-find-invalid-ip-addresses](https://github.com/Caovannho/LeetCode-Solutions/tree/master/3451-find-invalid-ip-addresses) |
 | [3465-find-products-with-valid-serial-numbers](https://github.com/Caovannho/LeetCode-Solutions/tree/master/3465-find-products-with-valid-serial-numbers) |
